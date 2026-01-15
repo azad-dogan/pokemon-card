@@ -7,3 +7,4 @@ pokemon kartlar arasında isimlere gore arama yapabilirsiniz
 - CSS
 - JavaScript
 
+![](screen.gif)
